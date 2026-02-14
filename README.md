@@ -32,6 +32,6 @@ pip install opencv-python numpy scipy
 ```
 
 ### References
-Course HW Page: https://rbe549.github.io/spring2026/hw/hw1/
-Zhang's Paper: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr98-71.pdf
+- Course HW Page: https://rbe549.github.io/spring2026/hw/hw1/
+- Zhang's Paper: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr98-71.pdf
 
